@@ -34,3 +34,5 @@ To set it as your default search engine, copy this
 http://127.0.0.1:8888/search?q=%s
 ```
 NOTE: hosting this through a domain does not guarantee it becoming an official SearXNG insance as per their policies.
+
+You can also access it through Tailscale https://f-droid.org/packages/com.tailscale.ipn/
