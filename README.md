@@ -4,6 +4,8 @@
 
 Download the scripts `install_dependencies_searxng.sh`, `setup_searxng.sh`, `update_searxng.sh` and `start_searxng.sh`
 
+Open Termux and run `termux-setup-storage` then open your file manager and add all of the scripts into the Termux directory.
+
 Run the following in this specific order:
 
 ### Update Termux packages
